@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rangkai PDF — Editor & Pembaca PDF Offline untuk Windows</title>
+  <link rel="icon" type="image/png" href="icon.png" />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: rgba(255, 255, 255, 0.05);
+      --border: rgba(255, 255, 255, 0.11);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent-1: #3b82f6;
+      --accent-2: #7c3aed;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(circle at 15% 15%, rgba(59,130,246,0.22), transparent 40%),
+        radial-gradient(circle at 85% 20%, rgba(124,58,237,0.24), transparent 42%),
+        radial-gradient(circle at 50% 90%, rgba(249,115,22,0.14), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container { max-width: 1040px; margin: 0 auto; padding: 28px 20px 64px; }
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 12px 18px; border-radius: 16px;
+      background: rgba(15, 23, 42, 0.65); border: 1px solid var(--border);
+      backdrop-filter: blur(14px); margin-bottom: 48px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 18px; }
+    .brand img { width: 36px; height: 36px; border-radius: 9px; object-fit: cover; background: #fff; }
+    .badge {
+      font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
+      background: rgba(59,130,246,0.18); color: #93c5fd; border: 1px solid rgba(59,130,246,0.35);
+    }
+    .hero { text-align: center; max-width: 760px; margin: 0 auto 48px; }
+    .hero-icon {
+      width: 92px; height: 92px; border-radius: 24px; margin: 0 auto 20px;
+      display: block; box-shadow: 0 20px 45px rgba(124,58,237,0.35);
+      background: #fff; object-fit: cover;
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 48px); font-weight: 800; letter-spacing: -0.02em;
+      line-height: 1.15; margin-bottom: 16px;
+      background: linear-gradient(120deg, #ffffff 30%, #93c5fd 70%, #fdba74 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .subtitle { font-size: 17px; color: var(--muted); margin-bottom: 30px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 16px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 14px 24px; border-radius: 12px; text-decoration: none;
+      font-weight: 700; font-size: 15px; transition: transform .16s ease;
+      cursor: pointer; border: 1px solid transparent;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+      color: #fff; box-shadow: 0 12px 28px rgba(59,130,246,0.35);
+    }
+    .btn-secondary {
+      background: var(--surface); color: var(--text); border-color: var(--border);
+      backdrop-filter: blur(10px);
+    }
+    .btn-coffee {
+      background: rgba(249,115,22,0.16); color: #fdba74; border-color: rgba(249,115,22,0.4);
+    }
+    .meta-line { font-size: 13px; color: var(--muted); }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px; margin-bottom: 38px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 20px; backdrop-filter: blur(12px);
+    }
+    .card h3 { font-size: 16px; margin-bottom: 8px; color: #fff; }
+    .card p { font-size: 13.5px; color: var(--muted); }
+    .panel {
+      background: rgba(15, 23, 42, 0.72); border: 1px solid var(--border);
+      border-radius: 18px; padding: 24px; margin-bottom: 24px;
+    }
+    .panel h2 { font-size: 19px; margin-bottom: 14px; }
+    .hash-box {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      background: rgba(2, 6, 23, 0.65); border: 1px solid var(--border);
+      border-radius: 10px; padding: 10px 14px; margin-top: 8px;
+      font-family: Consolas, monospace; font-size: 12px; color: #cbd5e1;
+      overflow-x: auto;
+    }
+    .copy-btn {
+      flex-shrink: 0; background: rgba(255,255,255,0.09); color: #fff;
+      border: 1px solid var(--border); border-radius: 8px;
+      padding: 6px 11px; font-size: 12px; cursor: pointer;
+    }
+    .steps { padding-left: 20px; color: #cbd5e1; font-size: 14px; }
+    .steps li { margin-bottom: 8px; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 36px; }
+    footer a { color: #93c5fd; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div class="brand">
+        <img src="icon.png" alt="Logo Rangkai PDF" onerror="this.style.display='none'" />
+        <span>Rangkai PDF</span>
+      </div>
+      <span class="badge">v1.0.0 &middot; Windows 64-bit</span>
+    </nav>
+
+    <section class="hero">
+      <img class="hero-icon" src="icon.png" alt="Rangkai PDF Icon" onerror="this.style.display='none'" />
+      <h1>Editor &amp; Pembaca PDF Offline yang Ringan</h1>
+      <p class="subtitle">
+        Buka, edit teks langsung di halaman, pasang tanda tangan &amp; stempel, hingga konversi ke Word, Excel, dan Gambar — sepenuhnya lokal tanpa unggah file ke internet.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/hydra91/rangkai-pdf/releases/latest/download/RangkaiPDF-v1.0.0-Setup.exe">
+          Unduh Installer (.exe) &middot; 36.6 MB
+        </a>
+        <a class="btn btn-secondary" href="https://github.com/hydra91/rangkai-pdf/releases/latest/download/RangkaiPDF-v1.0.0-Windows-x64.zip">
+          Versi Portable (.zip) &middot; 50.5 MB
+        </a>
+        <a class="btn btn-coffee" href="https://saweria.co/hydra91" target="_blank" rel="noopener">
+          &#9749; Buy Me a Coffee
+        </a>
+      </div>
+      <p class="meta-line">Gratis &middot; Windows 10 / 11 (x64) &middot; 100% Offline &amp; Privasi Terjaga</p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Edit Teks Langsung</h3>
+        <p>Klik blok teks pada halaman PDF untuk mengubah isi secara langsung, lengkap dengan dukungan dokumen ber-password.</p>
+      </div>
+      <div class="card">
+        <h3>Konversi Multi-Format</h3>
+        <p>Ubah PDF menjadi dokumen Word (.docx), Excel (.xlsx), maupun Gambar, serta buat PDF baru dari kumpulan foto.</p>
+      </div>
+      <div class="card">
+        <h3>Stempel &amp; QuickSign</h3>
+        <p>Tambahkan tanda tangan, stempel transparan, highlight, whiteout, putar, hapus, ekstrak, dan gabung halaman.</p>
+      </div>
+      <div class="card">
+        <h3>Integrasi Windows</h3>
+        <p>Bisa dijadikan pembuka file <code>.pdf</code> default di Windows 10 &amp; 11 agar dokumen langsung terbuka saat diklik dua kali.</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Cara Instalasi &amp; Catatan SmartScreen</h2>
+      <ol class="steps">
+        <li>Pilih <strong>Installer (.exe)</strong> untuk pemasangan otomatis lengkap dengan pintasan Desktop, atau pilih <strong>Portable (.zip)</strong> lalu ekstrak ke folder permanen (misalnya <code>C:\Apps\RangkaiPDF</code>).</li>
+        <li>Jika Windows SmartScreen menampilkan peringatan saat pertama dibuka, klik <strong>More info</strong> lalu pilih <strong>Run anyway</strong>.</li>
+        <li>Buka aplikasi dan klik <strong>Jadikan Default</strong> jika ingin menggunakan Rangkai PDF sebagai pembaca PDF utama.</li>
+      </ol>
+    </section>
+
+    <section class="panel">
+      <h2>Verifikasi Integritas (SHA-256)</h2>
+      <div style="font-size:13px;color:var(--muted);">RangkaiPDF-v1.0.0-Setup.exe (36.6 MB)</div>
+      <div class="hash-box">
+        <span id="hash-exe">C8D0A370615A68F9716CEA45217739C92AD736201795445B9331EA8D4984D3E5</span>
+        <button class="copy-btn" onclick="copyText('hash-exe', this)">Salin</button>
+      </div>
+
+      <div style="font-size:13px;color:var(--muted);margin-top:14px;">RangkaiPDF-v1.0.0-Windows-x64.zip (50.5 MB)</div>
+      <div class="hash-box">
+        <span id="hash-zip">3670A649571EC1C6CA05E7958D9295622FDCD1BD07E41854391969E1907B42A9</span>
+        <button class="copy-btn" onclick="copyText('hash-zip', this)">Salin</button>
+      </div>
+    </section>
+
+    <footer>
+      Rangkai PDF v1.0.0 &middot; Dibuat untuk penggunaan offline yang cepat &middot;
+      <a href="https://saweria.co/hydra91" target="_blank" rel="noopener">Dukung via Saweria</a>
+    </footer>
+  </div>
+
+  <script>
+    function copyText(id, btn) {
+      const txt = document.getElementById(id).textContent.trim();
+      navigator.clipboard.writeText(txt).then(() => {
+        const old = btn.textContent;
+        btn.textContent = "Tersalin!";
+        setTimeout(() => btn.textContent = old, 1600);
+      });
+    }
+  </script>
+</body>
+</html>
