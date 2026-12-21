@@ -113,8 +113,9 @@
         <img src="icon.png" alt="Logo Rangkai PDF" onerror="this.style.display='none'" />
         <span>Rangkai PDF</span>
       </div>
-      <span class="badge">v1.1.1 &middot; Windows 64-bit</span>
-    </nav>
+      <span class="badge">v1.1.2 &middot; Windows 64-bit</span>
+      <a href="#changelog" style="margin-left:14px;">Changelog</a>
+</nav>
 
     <section class="hero">
       <img class="hero-icon" src="icon.png" alt="Rangkai PDF Icon" onerror="this.style.display='none'" />
@@ -124,11 +125,11 @@
       </p>
 
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://github.com/hydra91/rangkai-pdf/releases/latest/download/RangkaiPDF-v1.1.1-Setup.exe">
-          Unduh Installer (.exe) &middot; 38.6 MB
+        <a class="btn btn-primary" href="https://github.com/hydra91/rangkai-pdf/releases/latest/download/RangkaiPDF-v1.1.2-Setup.exe">
+          Unduh Installer (.exe) &middot; 40.9 MB
         </a>
-        <a class="btn btn-secondary" href="https://github.com/hydra91/rangkai-pdf/releases/latest/download/RangkaiPDF-v1.1.1-Windows-x64.zip">
-          Versi Portable (.zip) &middot; 53.6 MB
+        <a class="btn btn-secondary" href="https://github.com/hydra91/rangkai-pdf/releases/latest/download/RangkaiPDF-v1.1.2-Windows-x64.zip">
+          Versi Portable (.zip) &middot; 57.0 MB
         </a>
         <a class="btn btn-coffee" href="https://saweria.co/hydra91" target="_blank" rel="noopener">
           &#9749; Buy Me a Coffee
@@ -167,21 +168,173 @@
 
     <section class="panel">
       <h2>Verifikasi Integritas (SHA-256)</h2>
-      <div style="font-size:13px;color:var(--muted);">RangkaiPDF-v1.1.1-Setup.exe (38.6 MB)</div>
+      <div style="font-size:13px;color:var(--muted);">RangkaiPDF-v1.1.2-Setup.exe (40.9 MB)</div>
       <div class="hash-box">
-        <span id="hash-exe">9D2132D3D0E808A6E9D523B1995EC0573CFFC4273DF9024973315728F719DE5A</span>
+        <span id="hash-exe">D1D1EC674E09A032C9D85874DB6F9C34A1EE13E4EBDC9B0E0FC18982D58AE259</span>
         <button class="copy-btn" onclick="copyText('hash-exe', this)">Salin</button>
       </div>
 
-      <div style="font-size:13px;color:var(--muted);margin-top:14px;">RangkaiPDF-v1.1.1-Windows-x64.zip (53.6 MB)</div>
+      <div style="font-size:13px;color:var(--muted);margin-top:14px;">RangkaiPDF-v1.1.2-Windows-x64.zip (57.0 MB)</div>
       <div class="hash-box">
-        <span id="hash-zip">C8C637A804B40AFDB9566FCE3DA41CEA8FD694878FE31687574AF9E873FA2C2C</span>
+        <span id="hash-zip">E8B8E6FAD2AB39FBC96AA9ED9119754C1E8129AEE24BA3E57B76E72C9454C6CA</span>
         <button class="copy-btn" onclick="copyText('hash-zip', this)">Salin</button>
       </div>
     </section>
 
-    <footer>
-      Rangkai PDF v1.1.1 &middot; Dibuat untuk penggunaan offline yang cepat &middot;
+    <!-- RANGKAI_WEB_CHANGELOG_START -->
+<style id="rk-web-changelog-style">
+  #changelog {
+    --rkcl-bg: #f8fafc;
+    --rkcl-card: #ffffff;
+    --rkcl-card-latest: #ffffff;
+    --rkcl-border: #e2e8f0;
+    --rkcl-border-latest: #93c5fd;
+    --rkcl-text: #0f172a;
+    --rkcl-muted: #64748b;
+    --rkcl-body: #334155;
+    --rkcl-ver-bg: #eff6ff;
+    --rkcl-ver-fg: #1d4ed8;
+    --rkcl-fix-bg: #fef3c7;
+    --rkcl-fix-fg: #b45309;
+    --rkcl-feat-bg: #e0f2fe;
+    --rkcl-feat-fg: #0369a1;
+
+    max-width: 1020px; margin: 48px auto 32px; padding: 32px 22px;
+    background: var(--rkcl-bg); color: var(--rkcl-text);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  .rk-wcl-head {
+    display: flex; align-items: flex-end; justify-content: space-between;
+    flex-wrap: wrap; gap: 12px; margin-bottom: 22px;
+  }
+  .rk-wcl-head h2 { margin: 0; font-size: 26px; font-weight: 800; color: var(--rkcl-text); }
+  .rk-wcl-head p { margin: 6px 0 0; font-size: 14px; color: var(--rkcl-muted); }
+  .rk-wcl-gh {
+    font-size: 13px; font-weight: 600; color: var(--rkcl-ver-fg);
+    text-decoration: none; padding: 7px 13px; border-radius: 9px;
+    border: 1px solid var(--rkcl-border-latest); background: var(--rkcl-ver-bg);
+  }
+  .rk-wcl-gh:hover { filter: brightness(1.08); }
+  .rk-wcl-timeline { display: flex; flex-direction: column; gap: 16px; }
+  .rk-wcl-card {
+    background: var(--rkcl-card); border: 1px solid var(--rkcl-border);
+    border-radius: 14px; padding: 20px 22px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+  }
+  .rk-wcl-card.latest {
+    background: var(--rkcl-card-latest); border-color: var(--rkcl-border-latest);
+  }
+  .rk-wcl-top {
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 8px; margin-bottom: 8px;
+  }
+  .rk-wcl-badges { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .rk-wcl-ver {
+    font-size: 13px; font-weight: 800; padding: 3px 11px; border-radius: 999px;
+    background: var(--rkcl-ver-bg); color: var(--rkcl-ver-fg);
+  }
+  .rk-wcl-tag {
+    font-size: 11px; font-weight: 700; padding: 2px 9px; border-radius: 999px;
+    background: rgba(34, 197, 94, 0.16); color: #22c55e;
+  }
+  .rk-wcl-date { font-size: 12.5px; color: var(--rkcl-muted); }
+  .rk-wcl-title { font-size: 16px; font-weight: 700; color: var(--rkcl-text); margin: 4px 0 12px; }
+  .rk-wcl-grp { margin-top: 10px; }
+  .rk-wcl-lbl {
+    display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.04em; padding: 2px 8px; border-radius: 6px; margin-bottom: 7px;
+    background: var(--rkcl-feat-bg); color: var(--rkcl-feat-fg);
+  }
+  .rk-wcl-lbl.fix { background: var(--rkcl-fix-bg); color: var(--rkcl-fix-fg); }
+  .rk-wcl-list { margin: 0; padding-left: 19px; display: flex; flex-direction: column; gap: 6px; }
+  .rk-wcl-list li { font-size: 13.8px; line-height: 1.55; color: var(--rkcl-body); }
+  .rk-wcl-list li b { color: var(--rkcl-text); }
+</style>
+
+<section id="changelog" aria-label="Riwayat Pembaruan Rangkai PDF">
+  <div class="rk-wcl-head">
+    <div>
+      <h2>Riwayat Pembaruan (Changelog)</h2>
+      <p>Catatan rilis, perbaikan bug, dan peningkatan fitur Rangkai PDF dari versi ke versi.</p>
+    </div>
+    <a class="rk-wcl-gh" href="https://github.com/hydra91/rangkai-pdf/releases" target="_blank" rel="noopener">Lihat Semua di GitHub Releases &rarr;</a>
+  </div>
+  <div id="rk-wcl-list" class="rk-wcl-timeline"></div>
+</section>
+
+<script id="rk-web-changelog-script">
+(function () {
+  const STATIC_RELEASES = [{"version": "1.1.2", "date": "21 Desember 2026", "badge": "Terbaru", "title": "Perbaikan PDF Terproteksi AES-256, Ikon Full HD & Navigasi Kompres", "groups": [{"label": "Perbaikan Utama", "tone": "fix", "items": ["PDF Terproteksi AES-256 (R=6 / V=5) Tampil Utuh: Integrasi dekriptor cadangan QPDF (pikepdf) otomatis di RAM agar seluruh halaman (1, 2, dst.), segmen teks, dan gambar tampil penuh tanpa halaman putih, sambil tetap menegakkan izin Cetak, Salin, Edit, Komentar/Form serta tombol Buka Kunci (Owner Password).", "Registrasi Tab PDF Ber-Password: Membuka dokumen terkunci kini mendaftarkan tab, ukuran berkas, dan status dokumen secara konsisten."]}, {"label": "Peningkatan Antarmuka & Pembaruan", "tone": "feat", "items": ["Tombol Kembali di Menu Kompres PDF: Menambahkan tombol '← Kembali' (serta pintasan Esc) di header panel Kompres PDF agar langsung balik ke dokumen aktif.", "Ikon Aplikasi Full-Bleed HD: Menghapus bingkai putih di pinggir ikon dan memperbesar lambang PDF 100% penuh agar sejajar di taskbar Windows 10/11.", "Sistem Changelog Terpadu: Menambahkan jendela Riwayat Pembaruan (Help → Changelog), pemformatan catatan rilis otomatis pada popup Cek Update, dan notifikasi 'Apa yang Baru' saat naik versi."]}]}, {"version": "1.1.2", "date": "21 Desember 2026", "badge": "Rilis Minor", "title": "Tombol Kembali Kompres PDF & Penyempurnaan Ikon Taskbar", "groups": [{"label": "Pembaruan", "tone": "feat", "items": ["Menambahkan tombol '← Kembali' dan pintasan Esc di panel Kompres PDF.", "Memperbesar proporsi ikon aplikasi (.ico & .png) tanpa bingkai putih agar tajam di taskbar Windows."]}]}, {"version": "1.1.2", "date": "20 Desember 2026", "badge": "Rilis Besar", "title": "OCR Offline Live, Konversi Office, Bandingkan PDF, Batch & Auto-Update", "groups": [{"label": "Fitur Baru", "tone": "feat", "items": ["OCR Offline Bahasa Indonesia & Inggris (Windows OCR) dengan mode Terapkan Langsung (Live) ke dokumen aktif.", "Konversi Office ke PDF (.docx, .xlsx, .pptx) dan PDF ke Word / Excel / PowerPoint / RTF / TXT / Gambar.", "Bandingkan 2 PDF berdampingan (visual diff), Pemrosesan Massal (Batch), dan Kompresi PDF dengan pratinjau persentase real-time.", "Dukungan Multi-Tab anti duplikat, File Terakhir (Recent Files), Mode Baca (Normal / Sepia / Gelap), Tampilan 2 Halaman, pengingat simpan sebelum keluar, serta Cek Update otomatis via GitHub Releases."]}]}, {"version": "1.1.2", "date": "Desember 2026", "badge": "Rilis Awal", "title": "Peluncuran Perdana Rangkai PDF Desktop", "groups": [{"label": "Fondasi Utama", "tone": "core", "items": ["Editor teks langsung di atas halaman PDF (Live On-Page Text Replacement) dengan deteksi font otomatis.", "Stempel, QuickSign (tanda tangan), Whiteout, Highlight, Shapes, Kelola Halaman (Putar, Hapus, Gabung, Ekstrak, Potong), Watermark, Nomor Halaman, dan Proteksi Password AES-256."]}]}];
+  const REPO = "hydra91/rangkai-pdf";
+
+  function esc(s) {
+    return String(s || "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  }
+  function fmtItem(s) {
+    const str = String(s || "");
+    const idx = str.indexOf(":");
+    if (idx > 0 && idx < 68) return `<b>${esc(str.slice(0, idx + 1))}</b>${esc(str.slice(idx + 1))}`;
+    return esc(str);
+  }
+  function render(entries) {
+    const root = document.getElementById("rk-wcl-list");
+    if (!root) return;
+    root.innerHTML = entries.map((e, i) => `
+      <article class="rk-wcl-card${i === 0 ? " latest" : ""}">
+        <div class="rk-wcl-top">
+          <div class="rk-wcl-badges">
+            <span class="rk-wcl-ver">v${esc(e.version)}</span>
+            ${e.badge ? `<span class="rk-wcl-tag">${esc(e.badge)}</span>` : ""}
+          </div>
+          <span class="rk-wcl-date">${esc(e.date)}</span>
+        </div>
+        <div class="rk-wcl-title">${esc(e.title)}</div>
+        ${(e.groups || []).map(g => `
+          <div class="rk-wcl-grp">
+            <span class="rk-wcl-lbl${g.tone === "fix" ? " fix" : ""}">${esc(g.label)}</span>
+            <ul class="rk-wcl-list">${(g.items || []).map(it => `<li>${fmtItem(it)}</li>`).join("")}</ul>
+          </div>
+        `).join("")}
+      </article>
+    `).join("");
+  }
+
+  render(STATIC_RELEASES);
+
+  fetch(`https://api.github.com/repos/${REPO}/releases?per_page=6`)
+    .then(r => r.ok ? r.json() : null)
+    .then(rels => {
+      if (!Array.isArray(rels) || !rels.length) return;
+      const known = new Set(STATIC_RELEASES.map(x => String(x.version).replace(/^v/i, "")));
+      const extras = [];
+      for (const rel of rels) {
+        const ver = String(rel.tag_name || "").replace(/^v/i, "").trim();
+        const body = String(rel.body || "").trim();
+        if (!ver || known.has(ver) || !body) continue;
+        const bullets = body.split(/\r?\n/)
+          .map(l => l.trim())
+          .filter(l => l.startsWith("- ") || l.startsWith("* "))
+          .map(l => l.slice(2).replace(/\*\*/g, "").trim())
+          .slice(0, 10);
+        if (!bullets.length) continue;
+        const dt = rel.published_at ? new Date(rel.published_at).toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" }) : "";
+        extras.push({
+          version: ver,
+          date: dt,
+          badge: "Rilis GitHub",
+          title: (rel.name || `Rangkai PDF v${ver}`).replace(/^Rangkai PDF\s*/i, "") || `Pembaruan v${ver}`,
+          groups: [{ label: "Pembaruan", tone: "feat", items: bullets }]
+        });
+      }
+      if (extras.length) render([...extras, ...STATIC_RELEASES]);
+    })
+    .catch(() => {});
+})();
+</script>
+<!-- RANGKAI_WEB_CHANGELOG_END -->
+
+<footer>
+      Rangkai PDF v1.1.2 &middot; Dibuat untuk penggunaan offline yang cepat &middot;
       <a href="https://saweria.co/hydra91" target="_blank" rel="noopener">Dukung via Saweria</a>
     </footer>
   </div>
