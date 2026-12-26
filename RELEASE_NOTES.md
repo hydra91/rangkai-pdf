@@ -1,15 +1,21 @@
-# Rangkai PDF v1.1.2
+## Rangkai PDF v1.1.3 — Mode Bawaan Hand (Geser Layar) untuk Baca PDF Lebih Aman
+*Tanggal rilis: 26 Desember 2026*
 
-Tanggal rilis: 21 December 2026
+### Peningkatan Kenyamanan & Keamanan Edit
+- **Mode Default Hand (Geser Layar):** Saat aplikasi baru dibuka atau saat membuka dokumen PDF baru, alat kini otomatis berada di mode **Hand** agar dokumen aman dibaca dan digeser tanpa risiko teks atau stempel ter-edit tidak sengaja.
+- **Alur Edit Tetap Nyaman:** Saat pengguna sengaja memilih alat edit (*Select, Edit, Type Text*, dll.), aksi *Undo/Redo* maupun putar halaman tetap mempertahankan alat aktif yang dipilih.
 
-## Pembaruan & Perbaikan di v1.1.2
-- **Perbaikan PDF Terproteksi AES-256 (R=6 / V=5):** Menambahkan mesin dekripsi cadangan berbasis **QPDF (`pikepdf`)** secara otomatis di RAM agar seluruh halaman (halaman 1, 2, dst.), segmen teks, dan gambar tampil utuh tanpa halaman putih, sambil tetap menegakkan status proteksi (Cetak, Salin, Edit, Komentar/Form) serta tombol Buka Kunci Pemilik.
-- **Perbaikan Registrasi Tab PDF Ber-Password:** Membuka dokumen terkunci kini mendaftarkan tab, ukuran berkas, dan state dokumen secara konsisten.
-- **Tombol Kembali di Menu Kompres PDF:** Menambahkan tombol `← Kembali` (dan pintasan `Esc`) pada header panel Kompres PDF.
-- **Ikon Aplikasi Full-Bleed HD:** Menghapus bingkai putih dan memperbesar lambang PDF 100% penuh di taskbar Windows.
+### Termasuk Semua Perbaikan v1.1.2
+- **PDF Terproteksi AES-256 (R=6 / V=5) Tampil Utuh** via dekriptor cadangan QPDF (`pikepdf`) di RAM.
+- **Sistem Changelog Terpadu** (Help → Changelog, format catatan rilis otomatis di Cek Update, & notifikasi *Apa yang Baru*).
+- **Ikon Aplikasi Full-Bleed HD** & tombol **`← Kembali`** di menu Kompres PDF.
 
-## Berkas Rilis & Checksum SHA-256
+### Cara Pembaruan
+- **Pengguna lama:** Buka **Rangkai PDF → Help → Cek Update** untuk mengunduh pembaruan otomatis, atau jalankan `RangkaiPDF-v1.1.3-Setup.exe` langsung menimpa versi sebelumnya.
+- **Versi portabel:** Ekstrak `RangkaiPDF-v1.1.3-Windows-x64.zip` lalu jalankan `RangkaiPDF.exe`.
+
+### Berkas Rilis & Checksum SHA-256
 | Berkas | Ukuran | SHA-256 |
 | :--- | :--- | :--- |
-| `RangkaiPDF-v1.1.2-Setup.exe` | 40.92 MB | `D1D1EC674E09A032C9D85874DB6F9C34A1EE13E4EBDC9B0E0FC18982D58AE259` |
-| `RangkaiPDF-v1.1.2-Windows-x64.zip` | 56.97 MB | `E8B8E6FAD2AB39FBC96AA9ED9119754C1E8129AEE24BA3E57B76E72C9454C6CA` |
+| `RangkaiPDF-v1.1.3-Setup.exe` | 41.34 MB | `3AD7A163A559AC1AE65C83D2BCDE2FA276BE460A048CD0A63B5E14514B8566F3` |
+| `RangkaiPDF-v1.1.3-Windows-x64.zip` | 57.78 MB | `683857CDDC922D9AD346C4757F8B4E1CEFC65E69C09E494D2B20CAE4C396A60D` |
