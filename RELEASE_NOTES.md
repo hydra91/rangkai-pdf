@@ -1,21 +1,23 @@
-## Rangkai PDF v1.1.3 — Mode Bawaan Hand (Geser Layar) untuk Baca PDF Lebih Aman
+## Rangkai PDF v1.1.4 — Mesin PDF ke Word Rangkai Native v3 (Windows x64)
 *Tanggal rilis: 26 Desember 2026*
 
-### Peningkatan Kenyamanan & Keamanan Edit
-- **Mode Default Hand (Geser Layar):** Saat aplikasi baru dibuka atau saat membuka dokumen PDF baru, alat kini otomatis berada di mode **Hand** agar dokumen aman dibaca dan digeser tanpa risiko teks atau stempel ter-edit tidak sengaja.
-- **Alur Edit Tetap Nyaman:** Saat pengguna sengaja memilih alat edit (*Select, Edit, Type Text*, dll.), aksi *Undo/Redo* maupun putar halaman tetap mempertahankan alat aktif yang dipilih.
+Pembaruan besar pada fitur konversi **PDF ke Word (.docx)** menggunakan mesin baru **Rangkai Native v3** yang bekerja 100% offline, cepat, dan menghasilkan layout setara editor PDF kelas profesional tanpa membutuhkan Microsoft Office.
 
-### Termasuk Semua Perbaikan v1.1.2
-- **PDF Terproteksi AES-256 (R=6 / V=5) Tampil Utuh** via dekriptor cadangan QPDF (`pikepdf`) di RAM.
-- **Sistem Changelog Terpadu** (Help → Changelog, format catatan rilis otomatis di Cek Update, & notifikasi *Apa yang Baru*).
-- **Ikon Aplikasi Full-Bleed HD** & tombol **`← Kembali`** di menu Kompres PDF.
+### Pembaruan Utama di v1.1.4
+- **Mesin PDF ke Word Rangkai Native v3 (100% Offline):** Menghasilkan dokumen `.docx` modern tanpa *Compatibility Mode*, menjaga jumlah halaman sama persis dengan PDF asli, dan langsung nyaman diedit.
+- **Pemetaan Font Windows Otomatis:** Membaca daftar font dari Registry Windows agar font surat resmi (*Bookman Old Style*, *Arial Narrow*, *Freestyle Script*, *Symbol*, dll.) tampil sesuai dokumen sumber.
+- **Presisi Tab Stops, Daftar Bertingkat & Tabel Asli:** Menjaga titik dua sejajar, daftar bertingkat (`1.`, `a.`, `b.`), serta tabel bergaris Word sejati tanpa spasi *justify* melar.
+- **Sinkronisasi Logo Kop, Stempel, QR Code & Garis Pemisah:** Mengunci posisi vertikal stempel dan QR Code BSrE sejajar baris teks, logo kop presisi, serta garis kop dan pemisah footer membentang penuh.
+- **Dua Pilihan Mode Konversi:** Mode utama **Presisi Layout — Rangkai Native** (rekomendasi, offline) dan mode kedua **Teks Mengalir (Microsoft Word Reflow)**.
 
-### Cara Pembaruan
-- **Pengguna lama:** Buka **Rangkai PDF → Help → Cek Update** untuk mengunduh pembaruan otomatis, atau jalankan `RangkaiPDF-v1.1.3-Setup.exe` langsung menimpa versi sebelumnya.
-- **Versi portabel:** Ekstrak `RangkaiPDF-v1.1.3-Windows-x64.zip` lalu jalankan `RangkaiPDF.exe`.
+### Detail Unduhan
+- **Installer (Direkomendasikan):** `RangkaiPDF-v1.1.4-Setup.exe` (42.4 MB)
+  - **SHA-256:** `6E3A528E8CE47E947957DDFEE32CD7DE6F6666E569197D4258910DA4962816FF`
+- **Portable:** `RangkaiPDF-v1.1.4-Windows-x64.zip` (58.9 MB)
+  - **SHA-256:** `4C19D1E8F812BEC79A48058873D2447BEC158B75A45487C7948E790E75F4800E`
+- **Sistem:** Windows 10 / 11 (64-bit)
 
-### Berkas Rilis & Checksum SHA-256
-| Berkas | Ukuran | SHA-256 |
-| :--- | :--- | :--- |
-| `RangkaiPDF-v1.1.3-Setup.exe` | 41.34 MB | `3AD7A163A559AC1AE65C83D2BCDE2FA276BE460A048CD0A63B5E14514B8566F3` |
-| `RangkaiPDF-v1.1.3-Windows-x64.zip` | 57.78 MB | `683857CDDC922D9AD346C4757F8B4E1CEFC65E69C09E494D2B20CAE4C396A60D` |
+### Cara Pakai
+1. **Installer (.exe):** Jalankan `RangkaiPDF-v1.1.4-Setup.exe` lalu ikuti langkah instalasi hingga selesai.
+2. **Portable (.zip):** Ekstrak `RangkaiPDF-v1.1.4-Windows-x64.zip` ke folder permanen (misalnya `C:\Apps\RangkaiPDF`), lalu jalankan `RangkaiPDF.exe`.
+3. Jika muncul peringatan Windows SmartScreen, pilih **More info** -> **Run anyway**.
