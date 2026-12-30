@@ -113,7 +113,7 @@
         <img src="icon.png" alt="Logo Rangkai PDF" onerror="this.style.display='none'" />
         <span>Rangkai PDF</span>
       </div>
-      <span class="badge">v1.1.4 &middot; Windows 64-bit</span>
+      <span class="badge">v1.1.5 &middot; Windows 64-bit</span>
       <a href="#changelog" style="margin-left:14px;">Changelog</a>
 </nav>
 
@@ -125,11 +125,11 @@
       </p>
 
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://github.com/hydra91/rangkai-pdf/releases/latest/download/RangkaiPDF-v1.1.4-Setup.exe">
-          Unduh Installer (.exe) &middot; 42.4 MB
+        <a class="btn btn-primary" href="https://github.com/hydra91/rangkai-pdf/releases/latest/download/RangkaiPDF-v1.1.5-Setup.exe">
+          Unduh Installer (.exe) &middot; 73.2 MB
         </a>
-        <a class="btn btn-secondary" href="https://github.com/hydra91/rangkai-pdf/releases/latest/download/RangkaiPDF-v1.1.4-Windows-x64.zip">
-          Versi Portable (.zip) &middot; 58.9 MB
+        <a class="btn btn-secondary" href="https://github.com/hydra91/rangkai-pdf/releases/latest/download/RangkaiPDF-v1.1.5-Windows-x64.zip">
+          Versi Portable (.zip) &middot; 104.4 MB
         </a>
         <a class="btn btn-coffee" href="https://saweria.co/hydra91" target="_blank" rel="noopener">
           &#9749; Buy Me a Coffee
@@ -168,15 +168,15 @@
 
     <section class="panel">
       <h2>Verifikasi Integritas (SHA-256)</h2>
-      <div style="font-size:13px;color:var(--muted);">RangkaiPDF-v1.1.4-Setup.exe (42.4 MB)</div>
+      <div style="font-size:13px;color:var(--muted);">RangkaiPDF-v1.1.5-Setup.exe (42.4 MB)</div>
       <div class="hash-box">
-        <span id="hash-exe">6E3A528E8CE47E947957DDFEE32CD7DE6F6666E569197D4258910DA4962816FF</span>
+        <span id="hash-exe">435BF112A5F7546B8B78C9454CCECE744CC700126BD1F369542C9C7EB3C0AF68</span>
         <button class="copy-btn" onclick="copyText('hash-exe', this)">Salin</button>
       </div>
 
-      <div style="font-size:13px;color:var(--muted);margin-top:14px;">RangkaiPDF-v1.1.4-Windows-x64.zip (58.9 MB)</div>
+      <div style="font-size:13px;color:var(--muted);margin-top:14px;">RangkaiPDF-v1.1.5-Windows-x64.zip (58.9 MB)</div>
       <div class="hash-box">
-        <span id="hash-zip">4C19D1E8F812BEC79A48058873D2447BEC158B75A45487C7948E790E75F4800E</span>
+        <span id="hash-zip">4F3B51D1157FD5E78A2C1090748B48EFCA9CBB05B7DE994E759EBAE3EAC2A4FB</span>
         <button class="copy-btn" onclick="copyText('hash-zip', this)">Salin</button>
       </div>
     </section>
@@ -287,10 +287,11 @@
   const ver = (a, b, c) => `${a}.${b}.${c}`;
 
   const STATIC_RELEASES = [
+    { version: ver(1, 1, 5), date: "30 Desember 2026", badge: "Terbaru", title: "Ekstraktor TTD/Stempel 300 DPI, Edit OCR Anti-Ghost & Kalibrasi Font Scan", groups: [{ label: "Ringkasan", tone: "feat", items: ["Ambil TTD 300 DPI", "Edit OCR Jaga Stempel & Font Scan", "Anti-Ghost Text"] }] },
     {
       version: ver(1, 1, 4),
       date: "26 Desember 2026",
-      badge: "Terbaru",
+      badge: "Rilis Sebelumnya",
       title: "Mesin PDF ke Word Rangkai Native v3 (Presisi Layout 100% Offline)",
       groups: [
         {
@@ -488,7 +489,7 @@
 <!-- RANGKAI_WEB_CHANGELOG_END -->
 
 <footer>
-      Rangkai PDF v1.1.4 &middot; Dibuat untuk penggunaan offline yang cepat &middot;
+      Rangkai PDF v1.1.5 &middot; Dibuat untuk penggunaan offline yang cepat &middot;
       <a href="https://saweria.co/hydra91" target="_blank" rel="noopener">Dukung via Saweria</a>
     </footer>
   </div>
